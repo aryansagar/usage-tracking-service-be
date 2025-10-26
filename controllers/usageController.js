@@ -1,5 +1,5 @@
 const Feature = require('../models/Feature');
-const quotaService = require('../services/quotaService');
+const quotaService = require('../services/QuotaService');
 
 exports.getAllUserUsage = async (req, res) => {
   try {
